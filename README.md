@@ -8,12 +8,7 @@
 
 ### About Me
 
-Hey, I'm **Matheus** — an **Information Systems** undergraduate at the **Federal University of Juiz de Fora (UFJF)** (`2023 – present`), passionate about turning ideas into clean, practical software.
-
-- Exploring **web, mobile, and back-end** development — from UI craft to solid architecture
-- Studying **Design Patterns, OOP, and software engineering** through hands-on academic and personal projects
-- Always curious about learning new tools, solving problems, and occasionally experimenting with **game dev**
-- Based in **Juiz de Fora, MG, Brazil**
+I'm an Information Systems student at UFJF (started in 2023), based in Juiz de Fora, Brazil. I spend most of my time building web and mobile apps, studying software architecture and design patterns in Java, and occasionally messing around with game dev. Always learning something new and trying to write better code than yesterday.
 
 <br />
 
