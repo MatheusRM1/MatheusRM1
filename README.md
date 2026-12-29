@@ -6,7 +6,14 @@
 
 <br />
 
-Undergraduate in **Information Systems** at the **Federal University of Juiz de Fora (UFJF)** (`2023 – present`), focused on **web, mobile, and back-end** development with clean code and thoughtful architecture.
+### About Me
+
+Hey, I'm **Matheus** — an **Information Systems** undergraduate at the **Federal University of Juiz de Fora (UFJF)** (`2023 – present`), passionate about turning ideas into clean, practical software.
+
+- Exploring **web, mobile, and back-end** development — from UI craft to solid architecture
+- Studying **Design Patterns, OOP, and software engineering** through hands-on academic and personal projects
+- Always curious about learning new tools, solving problems, and occasionally experimenting with **game dev**
+- Based in **Juiz de Fora, MG, Brazil**
 
 <br />
 
@@ -28,6 +35,7 @@ Undergraduate in **Information Systems** at the **Federal University of Juiz de 
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C5CFA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-menezes-915684213/)
+[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=7C5CFA)](https://www.instagram.com/matheus_menezes321/)
 [![Email](https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=7C5CFA)](mailto:matheusmenezzes10@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MatheusRM1)
 
