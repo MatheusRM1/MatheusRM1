@@ -30,6 +30,21 @@
 
 <br />
 
+### Stats
+
+<img height="155" src="https://github-readme-stats.vercel.app/api?username=MatheusRM1&show_icons=true&hide_title=false&bg_color=0E0E14&border_color=27272A&title_color=A78BFA&icon_color=7C5CFA&text_color=D4D4D8&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusRM1&layout=compact&langs_count=6&bg_color=0E0E14&border_color=27272A&title_color=A78BFA&text_color=D4D4D8" alt="Top Languages" />
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusRM1/MatheusRM1/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MatheusRM1/MatheusRM1/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/MatheusRM1/MatheusRM1/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+<br />
+
 ### Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C5CFA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-menezes-915684213/)
