@@ -2,28 +2,32 @@
 
 <img src="./assets/header.svg" alt="Matheus Ribeiro Menezes" width="100%" />
 
-</div>
-
-<br />
-
-### About Me
-
-I'm an Information Systems student at UFJF (started in 2023), based in Juiz de Fora, Brazil. I spend most of my time building web and mobile apps, studying software architecture and design patterns in Java, and occasionally messing around with game dev. Always learning something new and trying to write better code than yesterday.
-
 <br />
 
 ### Tech Stack
 
+**Front-end & Mobile**  
 ![Next.js](https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=7C5CFA)
 ![React Native](https://img.shields.io/badge/React_Native-18181B?style=flat-square&logo=react&logoColor=7C5CFA)
 ![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=7C5CFA)
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=7C5CFA)
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=7C5CFA)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=7C5CFA)
+
+**Back-end**  
 ![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=7C5CFA)
 ![Laravel](https://img.shields.io/badge/Laravel-18181B?style=flat-square&logo=laravel&logoColor=7C5CFA)
 ![Symfony](https://img.shields.io/badge/Symfony-18181B?style=flat-square&logo=symfony&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=7C5CFA)
+![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=7C5CFA)
+
+**Tools & Game Dev**  
 ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=7C5CFA)
+![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-18181B?style=flat-square&logo=godotengine&logoColor=7C5CFA)
+![Scrum](https://img.shields.io/badge/Scrum-18181B?style=flat-square&logo=scrumalliance&logoColor=7C5CFA)
+![Trello](https://img.shields.io/badge/Trello-18181B?style=flat-square&logo=trello&logoColor=7C5CFA)
 
 <br />
 
@@ -37,3 +41,5 @@ I'm an Information Systems student at UFJF (started in 2023), based in Juiz de F
 <br />
 
 <img src="./assets/footer.svg" alt="" width="100%" />
+
+</div>
