@@ -116,7 +116,7 @@
     <rect class="line-scan" x="345" y="147.5" width="160" height="2.5" fill="url(#accentLine)" rx="1.25"/>
 
     <!-- Tagline -->
-    <text x="425" y="176" text-anchor="middle" class="tagline">Mobile &amp; Full Stack Developer  ·  React Native · Next.js · PHP · Java</text>
+    <text x="425" y="176" text-anchor="middle" class="tagline">Mobile &amp; Full Stack Developer</text>
 
     <!-- Crisp subtle border -->
     <rect x="0.5" y="0.5" width="849" height="209" rx="13.5" stroke="#27272A" stroke-width="1"/>
