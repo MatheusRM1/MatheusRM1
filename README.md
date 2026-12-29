@@ -22,10 +22,9 @@
 ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=7C5CFA)
 ![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=7C5CFA)
 
-**Tools & Game Dev**  
+**Tools**  
 ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=7C5CFA)
 ![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-18181B?style=flat-square&logo=godotengine&logoColor=7C5CFA)
 ![Scrum](https://img.shields.io/badge/Scrum-18181B?style=flat-square&logo=scrumalliance&logoColor=7C5CFA)
 ![Trello](https://img.shields.io/badge/Trello-18181B?style=flat-square&logo=trello&logoColor=7C5CFA)
 
