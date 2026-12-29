@@ -32,8 +32,8 @@
 
 ### Stats
 
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=MatheusRM1&show_icons=true&hide_title=false&bg_color=0E0E14&border_color=27272A&title_color=A78BFA&icon_color=7C5CFA&text_color=D4D4D8&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusRM1&layout=compact&langs_count=6&bg_color=0E0E14&border_color=27272A&title_color=A78BFA&text_color=D4D4D8" alt="Top Languages" />
+<img width="48%" src="https://raw.githubusercontent.com/MatheusRM1/MatheusRM1/output/stats.svg" alt="GitHub Stats" />
+<img width="48%" src="https://raw.githubusercontent.com/MatheusRM1/MatheusRM1/output/top-langs.svg" alt="Top Languages" />
 
 <br /><br />
 
